@@ -1,0 +1,94 @@
+{
+  "generated": "2026-12-18 11:58:48",
+  "hardware": {
+    "serial_port": "none",
+    "flash_size_source": "config.json",
+    "flash_size_bytes": 4194304,
+    "arduino_sketch": "/home/claude/DF4TECH-AUTO-VIDEO/output/arduinodroid/DF4TechVideo",
+    "firmware_build": "not requested",
+    "upload": "not performed (ArduinoDroid target: compile/upload the generated sketch in ArduinoDroid)"
+  },
+  "conversion": {
+    "input": {
+      "path": "/home/claude/DF4TECH-AUTO-VIDEO/input/videoplayback_3.mp4",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 3840,
+      "height": 2160,
+      "sar": 1.0,
+      "rotation": 0,
+      "fps": 59.981,
+      "duration": 7.765601,
+      "nb_frames": 465,
+      "size_bytes": 52592056,
+      "has_audio": true,
+      "display_size": [
+        3840.0,
+        2160.0
+      ],
+      "aspect_ratio": 1.7778
+    },
+    "layout": {
+      "mode": "letterbox",
+      "frame_w": 160,
+      "frame_h": 90,
+      "vf": "scale=160:90:flags=lanczos"
+    },
+    "notes": [
+      "letterbox: video area 160x90 centred on 160x128 (only that area is stored and decoded)",
+      "source is 7.77s; only the first 7.0s were used (0.77s intentionally dropped)"
+    ],
+    "jpeg_quality": 80,
+    "quality_trials_storage_cost": {
+      "25": 270640,
+      "57": 427531,
+      "73": 546209,
+      "77": 594621,
+      "79": 620829,
+      "80": 637612,
+      "81": 655960,
+      "90": 894043
+    },
+    "container_file": "/home/claude/DF4TECH-AUTO-VIDEO/output/arduinodroid/video.dfv",
+    "container_bytes": 637612,
+    "storage_cost_bytes": 637612,
+    "storage_budget_bytes": 645184,
+    "storage_used_pct": 98.8,
+    "validation": {
+      "ok": true,
+      "warnings": [],
+      "header": {
+        "canvas_w": 160,
+        "canvas_h": 128,
+        "frame_w": 160,
+        "frame_h": 90,
+        "fps": 20,
+        "frame_count": 140,
+        "duration_ms": 7000,
+        "max_frame_size": 7073,
+        "total_size": 637612,
+        "version": 1
+      },
+      "stats": {
+        "frames_checked": 140,
+        "min_frame": 374,
+        "max_frame": 7073,
+        "mean_frame": 4550.1,
+        "total_bytes": 637612
+      }
+    },
+    "convert_seconds": 10.6
+  },
+  "display": "160x128",
+  "fps": 20,
+  "frames": 140,
+  "tests": {
+    "returncode": 0,
+    "tail": [
+      "----------------------------------------------------------------------",
+      "Ran 29 tests in 4.008s",
+      "",
+      "OK (skipped=1)"
+    ]
+  }
+}

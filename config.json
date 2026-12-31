@@ -1,0 +1,56 @@
+{
+  "hardware": {
+    "mcu": "ESP32-C3 Super Mini",
+    "pins": { "sck": 6, "mosi": 7, "rst": 9, "dc": 10, "cs": 4 },
+    "display": {
+      "driver": "ST7735",
+      "width": 160,
+      "height": 128,
+      "rotation": 1,
+      "init_tab": "BLACKTAB",
+      "spi_hz": 27000000
+    },
+    "flash_size_bytes": 4194304
+  },
+  "video": {
+    "max_duration_s": 7.0,
+    "fps": 20,
+    "start_offset_s": 0.0,
+    "fit_mode": "letterbox",
+    "crop_focus_x": 0.5,
+    "crop_focus_y": 0.5,
+    "short_video_policy": "hold_last"
+  },
+  "jpeg": {
+    "max_quality": 90,
+    "min_quality": 25,
+    "subsampling": "4:2:0",
+    "optimize": true
+  },
+  "storage": {
+    "mode": "littlefs",
+    "partition_csv": "firmware/partitions.csv",
+    "fs_partition_name": "spiffs",
+    "video_filename": "video.dfv",
+    "fs_block_size": 4096,
+    "fs_reserve_blocks": 8,
+    "safety_margin_bytes": 65536,
+    "embedded": {
+      "app_partition_bytes": 1310720,
+      "firmware_base_bytes": 600000
+    }
+  },
+  "playback": {
+    "drop_late_frames": false,
+    "loop_pause_ms": 0,
+    "startup_ms": 1500,
+    "stats_every_loop": false
+  },
+  "toolchain": {
+    "pio_env_littlefs": "esp32c3",
+    "pio_env_embedded": "esp32c3_embedded",
+    "port": "auto",
+    "serial_baud": 115200,
+    "monitor_timeout_s": 60
+  }
+}
