@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# PlatformIO
+.pio/
+
+# Local media inputs (samples in output/ and firmware/data/ are committed)
+input/*.mp4
+input/*.mov
+input/*.mkv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
